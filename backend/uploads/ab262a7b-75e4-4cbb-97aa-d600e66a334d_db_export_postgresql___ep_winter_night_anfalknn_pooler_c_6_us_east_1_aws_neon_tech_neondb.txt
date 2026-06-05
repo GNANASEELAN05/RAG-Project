@@ -1,0 +1,46 @@
+--- Table: achievements ---
+No data in table.
+
+--- Table: education_items ---
+No data in table.
+
+--- Table: experience_items ---
+No data in table.
+
+--- Table: language_experience ---
+No data in table.
+
+--- Table: portfolio_profile ---
+No data in table.
+
+--- Table: portfolio_skills ---
+No data in table.
+
+--- Table: projects ---
+No data in table.
+
+--- Table: resume_files ---
+No data in table.
+
+--- Table: social_links ---
+id: 1 | contact_title: None | email: dhonikohli@gmail.com | github: None | linkedin: None | owner_username: dheena | phone: 9345218656 | website: None
+
+--- Table: profile_images ---
+No data in table.
+
+--- Table: master_admin ---
+No data in table.
+
+--- Table: upi_qr_images ---
+id: 1 | content_type: image/png | data: <memory at 0x00000197E49E3700> | file_name: EXCEL Poster (1).png | tier: premium1 | uploaded_at: 2026-03-20 09:59:52.763842
+id: 2 | content_type: image/png | data: <memory at 0x00000197E49E2D40> | file_name: EXCEL Poster (1).png | tier: premium2 | uploaded_at: 2026-03-20 10:14:00.899369
+
+--- Table: payment_requests ---
+No data in table.
+
+--- Table: preview_pdf ---
+id: 1 | data: <memory at 0x00000197E49E19C0> | file_name: EXCEL Poster.pdf | tier: premium1 | uploaded_at: 2026-03-20 04:17:25.283386
+
+--- Table: users ---
+No data in table.
+

@@ -1,0 +1,49 @@
+--- Table: public.achievements (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.education_items (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.experience_items (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.language_experience (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.portfolio_profile (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.portfolio_skills (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.projects (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.resume_files (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.social_links (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+[Table: public.social_links | owner_username: dheena | email: dhonikohli@gmail.com] id: 1 | contact_title: None | email: dhonikohli@gmail.com | github: None | linkedin: None | owner_username: dheena | phone: 9345218656 | website: None
+
+--- Table: public.profile_images (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.master_admin (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.upi_qr_images (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+[Table: public.upi_qr_images | owner_username: dheena | email: dhonikohli@gmail.com] id: 1 | content_type: image/png | data: <binary data> | file_name: EXCEL Poster (1).png | tier: premium1 | uploaded_at: 2026-03-20 09:59:52.763842
+[Table: public.upi_qr_images | owner_username: dheena | email: dhonikohli@gmail.com] id: 2 | content_type: image/png | data: <binary data> | file_name: EXCEL Poster (1).png | tier: premium2 | uploaded_at: 2026-03-20 10:14:00.899369
+
+--- Table: public.payment_requests (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+--- Table: public.preview_pdf (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+[Table: public.preview_pdf | owner_username: dheena | email: dhonikohli@gmail.com] id: 1 | data: <binary data> | file_name: EXCEL Poster.pdf | tier: premium1 | uploaded_at: 2026-03-20 04:17:25.283386
+
+--- Table: public.users (Profile Context: owner_username: dheena | email: dhonikohli@gmail.com) ---
+No data in table.
+
+
+--- Neon DB Setup Alert ---
+Warning: Your primary portfolio content tables (like projects, experience_items, achievements) are empty. If you are using Neon DB, please ensure you copied the connection string for the CORRECT branch (e.g., 'production' instead of the default 'main' branch) and that your tables contain data.

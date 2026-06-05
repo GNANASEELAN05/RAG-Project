@@ -1,0 +1,100 @@
+/* Widget Namespace */
+#makerag-widget-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#makerag-widget-container * {
+  box-sizing: border-box;
+}
+
+/* FAB Button */
+.makerag-fab {
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  outline: none;
+}
+
+.makerag-fab:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.makerag-close-icon {
+  display: none;
+}
+
+/* Iframe Container */
+.makerag-iframe-container {
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  width: 380px;
+  height: 600px;
+  max-height: calc(100vh - 120px);
+  background-color: transparent;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+  transform-origin: bottom right;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.makerag-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: transparent;
+}
+
+/* Toggle States */
+#makerag-widget-container.makerag-closed .makerag-iframe-container {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.9);
+  pointer-events: none;
+}
+
+#makerag-widget-container:not(.makerag-closed) .makerag-fab svg:first-child {
+  display: none;
+}
+
+#makerag-widget-container:not(.makerag-closed) .makerag-fab .makerag-close-icon {
+  display: block;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+  .makerag-iframe-container {
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    bottom: -24px; /* offset the container's bottom: 24px */
+    right: -24px;
+    border-radius: 0;
+    border: none;
+  }
+
+  /* Don't hide FAB on mobile, just keep it above, or if we want fullscreen we can hide FAB and use iframe's own close button.
+     Actually, if iframe covers fullscreen, FAB will be covered if z-index isn't higher, but FAB is a sibling.
+     Let's keep FAB above iframe */
+  .makerag-fab {
+    z-index: 10;
+  }
+}
